@@ -1,146 +1,199 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,55:123B3A,100:2DD4BF&height=210&section=header&text=FABIAN%20CASTRO&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=SYSTEMS%20ENGINEERING%20%E2%80%A2%20AUTOMATION%20%E2%80%A2%20AI&descSize=15&descAlignY=59&animation=fadeIn" width="100%" alt="Fabian Castro — Systems Engineering, Automation and AI" />
+<img src="./assets/profile-hero.svg" width="100%" alt="Fabian Castro — Systems, automation and software" />
 
-<a href="https://fabian-castro.dev">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3200&pause=900&color=5EEAD4&center=true&vCenter=true&width=760&lines=I+build+technology+that+solves+real+problems.;Turning+operational+complexity+into+useful+systems.;From+AI-powered+ideas+to+working+products.;Thoughtful+automation.+Reliable+software.+Human+impact." alt="Typing introduction" />
-</a>
+<p>
+  <a href="https://fabian-castro.dev">PORTFOLIO ↗</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/FabianUcode">GITHUB</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/jose-fabian-castro-lujan-ripoll-096084275/">LINKEDIN ↗</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:fabiancastrol2005@gmail.com">EMAIL ↗</a>
+</p>
+
+<sub>BASED IN PERU &nbsp; / &nbsp; SYSTEMS ENGINEERING &nbsp; / &nbsp; ENGLISH + SPANISH</sub>
+
+</div>
+
+---
+
+<table>
+  <tr>
+    <td align="center" width="25%"><strong>3+ years</strong><br/><sub>building systems &amp; tools</sub></td>
+    <td align="center" width="25%"><strong>2h → 3m</strong><br/><sub>automated reporting workflow</sub></td>
+    <td align="center" width="25%"><strong>IT + AI</strong><br/><sub>operations to automation</sub></td>
+    <td align="center" width="25%"><strong>Idea → Ship</strong><br/><sub>product mindset</sub></td>
+  </tr>
+</table>
+
+## 01 / The way I build
+
+I'm a **Systems Engineer and Support Specialist** working at the intersection of IT operations, process improvement, automation, and software development.
+
+I enjoy getting close to a problem before reaching for a tool: understanding the people involved, mapping the workflow, finding the repetitive or fragile parts, and building something that makes the whole process work better.
+
+My work moves between two worlds:
+
+- **Operations:** technical support, quality assurance, device and access management, documentation, and continuous improvement.
+- **Engineering:** full-stack applications, APIs, AI-powered workflows, data systems, and cloud infrastructure.
+
+I care about software that is useful, understandable, and reliable — not just software that looks impressive in a demo.
+
+## 02 / Selected work
+
+A selection of products, prototypes, and systems. Each one is labelled by its real stage; some are public products, while others are internal or experimental work.
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://mi-super-app-brown.vercel.app/">
+        <img src="./assets/project-yanope.svg" width="100%" alt="YANOPE — AI personal finance project artwork" />
+      </a>
+      <h3>01 · YANOPE</h3>
+      <p><strong>Personal finance, with an AI layer.</strong></p>
+      <p>A finance platform designed around how people actually talk about money. Add expenses by text, voice, or receipt photo; let AI structure the details, then ask questions about real spending data.</p>
+      <p><sub>ACTIVE PRODUCT</sub></p>
+      <p><code>Next.js</code> <code>React Native</code> <code>TypeScript</code> <code>Supabase</code> <code>Gemini</code></p>
+      <p><a href="https://mi-super-app-brown.vercel.app/">Open YANOPE ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://surfvr.site">
+        <img src="./assets/project-surfvr.svg" width="100%" alt="SurfVR — surfing simulation project artwork" />
+      </a>
+      <h3>02 · SURFVR</h3>
+      <p><strong>A surfing simulator built around feel and physics.</strong></p>
+      <p>An experimental game prototype exploring evolving waves, board dynamics, carving, pumping, tubes, and the challenge of finding a line through a moving ocean. The current prototype is playable with keyboard controls.</p>
+      <p><sub>PLAYABLE PROTOTYPE</sub></p>
+      <p><code>Unity 6</code> <code>C#</code> <code>Wave physics</code> <code>VR exploration</code></p>
+      <p><a href="https://surfvr.site">Explore SurfVR ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://educa.deslumbraperu.com">
+        <img src="./assets/project-deslumbra.svg" width="100%" alt="Deslumbra digital ecosystem project artwork" />
+      </a>
+      <h3>03 · DESLUMBRA DIGITAL</h3>
+      <p><strong>A connected education and operations ecosystem.</strong></p>
+      <p>A digital platform for Deslumbra Perú, connecting its public website with an online learning experience. The LMS includes authentication, enrollment, lesson progress, quizzes, certificates, email workflows, and media delivery.</p>
+      <p><sub>LIVE / EVOLVING</sub></p>
+      <p><code>Vue 3</code> <code>Hono</code> <code>Cloudflare Workers</code> <code>D1</code></p>
+      <p><a href="https://deslumbraperu.com">Corporate site ↗</a> &nbsp;·&nbsp; <a href="https://educa.deslumbraperu.com">Education platform ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./assets/project-systems.svg" width="100%" alt="Internal systems and workflow automation project artwork" />
+      <h3>04 · INTER INVENTORY IT</h3>
+      <p><strong>Making internal operations more visible.</strong></p>
+      <p>An internal asset-management system covering equipment lifecycle, assignments, reassignments, offboarding, dashboards, reporting, audit trails, role-based access, and an AI assistant for read-only queries.</p>
+      <p><sub>INTERNAL SYSTEM</sub></p>
+      <p><code>Vue 3</code> <code>TypeScript</code> <code>Supabase</code> <code>PostgreSQL</code></p>
+    </td>
+  </tr>
+</table>
+
+### Other explorations
+
+**AI workflows &amp; agents** — experimenting with ways to connect language models, tools, and repeatable processes to remove operational friction. I like the practical question: *what becomes easier for a person after this is built?*
+
+## 03 / Engineering toolkit
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>⌘ Languages &amp; application development</strong><br/><br/>
+      <code>Python</code> <code>Java</code> <code>JavaScript</code> <code>TypeScript</code> <code>SQL</code><br/><br/>
+      <strong>▤ Frontend</strong><br/><br/>
+      <code>Vue.js</code> <code>React</code> <code>Next.js</code> <code>Tailwind CSS</code> <code>Astro</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong>⌘ Backend &amp; data</strong><br/><br/>
+      <code>Node.js</code> <code>Hono</code> <code>Spring Boot</code> <code>REST APIs</code> <code>PostgreSQL</code> <code>MySQL</code> <code>Supabase</code><br/><br/>
+      <strong>▤ Infrastructure</strong><br/><br/>
+      <code>Cloudflare Workers</code> <code>D1</code> <code>Docker</code> <code>Vercel</code> <code>Git</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>✳ AI &amp; automation</strong><br/><br/>
+      <code>Gemini API</code> <code>Claude</code> <code>n8n</code> <code>OCR</code> <code>Voice workflows</code> <code>Python automation</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong>⚙ Tools &amp; operations</strong><br/><br/>
+      <code>GitHub</code> <code>Jira</code> <code>Playwright</code> <code>Apple Business Manager</code> <code>IT operations</code>
+    </td>
+  </tr>
+</table>
+
+## 04 / Experience
+
+<table>
+  <tr>
+    <td width="24%" valign="top"><strong>Feb 2026 — Now</strong><br/><sub>CURRENT ROLE</sub></td>
+    <td valign="top">
+      **Support Specialist — Delivery Quality** · OpenLoop
+
+      Quality assurance and continuous improvement across support operations. Building automation with Python, REST APIs, and workflow tools; tracking turnaround time, SLA compliance, and resolution quality; documenting processes and supporting adoption of internal tools.
+    </td>
+  </tr>
+  <tr>
+    <td width="24%" valign="top"><strong>May 2025 — Feb 2026</strong></td>
+    <td valign="top">
+      **Technical Support Representative** · OpenLoop
+
+      L1 technical support for U.S. healthcare providers across access, application, and workflow issues. Licensing, onboarding and offboarding, provisioning, troubleshooting, escalation, and small scripts or API integrations to reduce repetitive work.
+    </td>
+  </tr>
+  <tr>
+    <td width="24%" valign="top"><strong>Jan 2023 — May 2025</strong></td>
+    <td valign="top">
+      **Tech &amp; Audiovisual Specialist** · Deslumbra Perú
+
+      Supported Windows, macOS, and Linux environments; delivered reliable audiovisual setups for workshops and events; built internal tools for scheduling, attendance, reporting, and operations; and helped launch the corporate website and e-learning platform.
+    </td>
+  </tr>
+</table>
+
+## 05 / How I approach a problem
+
+<div align="center">
+  <img src="./assets/project-systems.svg" width="88%" alt="A workflow: request, process, improve" />
+</div>
+
+1. **Understand the context** — talk to the people using the process and map what really happens.
+2. **Find the friction** — identify manual work, repeated decisions, broken handoffs, and missing visibility.
+3. **Build the smallest useful solution** — automate, integrate, or create a focused tool.
+4. **Measure and improve** — check whether it made the workflow faster, clearer, and more reliable.
+
+## 06 / Learning & certifications
+
+- **Scrum Fundamentals Certified**
+- **Leading People and Teams** — Coursera
+- **Coaching Ontológico** — Axon Training
+- **TOEFL ITP Advanced** — ICPNA
+
+## 07 / Beyond the screen
+
+🌊 Surfing, ocean time, and building SurfVR.
+
+🎸 Music, guitar, and learning violin.
+
+🧠 Curious about AI agents, human-computer interaction, and the small details that make a product feel great.
+
+---
+
+<div align="center">
+
+### Have a useful problem to solve?
+
+I enjoy building thoughtful products, improving workflows, and working with people who care about doing things well.
 
 <br/>
 
-<a href="https://fabian-castro.dev"><img src="https://img.shields.io/badge/PORTFOLIO-fabian--castro.dev-0D9488?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/jose-fabian-castro-lujan-ripoll-096084275"><img src="https://img.shields.io/badge/LINKEDIN-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:fabiancastrol2005@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Say%20hello-334155?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-
+<a href="https://fabian-castro.dev"><strong>fabian-castro.dev ↗</strong></a>
+<br/>
+<a href="mailto:fabiancastrol2005@gmail.com">fabiancastrol2005@gmail.com</a>
 <br/><br/>
-
-![Profile views](https://komarev.com/ghpvc/?username=FabianUcode&style=flat-square&color=0D9488&label=PROFILE+VIEWS)
-
-</div>
-
----
-
-## / 01 — ABOUT
-
-I'm a **Systems Engineer and Support Specialist** interested in the space where people, processes, and technology meet.
-
-I like understanding how things actually work, finding the friction, and building the missing piece — whether that's an automation, an internal tool, an AI-powered workflow, or a product from the ground up.
-
-- ⚙️ **Systems & operations** — IT operations, process improvement, technical support, and reliable internal tools.
-- 🤖 **AI & automation** — practical AI adoption, Python workflows, APIs, and tools that eliminate repetitive work.
-- 🧩 **Product engineering** — full-stack development, thoughtful interfaces, backend systems, and infrastructure.
-- 🌎 **Communication** — comfortable collaborating across technical teams in English and Spanish.
-
-<div align="center">
-
-| **3+ years** | **2h → 3m** | **End-to-end** |
-|:---:|:---:|:---:|
-| Building systems & tools | Reporting workflow automated | From idea to deployment |
-
-</div>
-
-## / 02 — SELECTED WORK
-
-A few things I've built, explored, and put to work. Different projects are at different stages — I believe in being honest about what is a live product, a prototype, or an ongoing exploration.
-
-### 01 · YANOPE
-**AI-powered personal finance · Active product**
-
-A personal finance platform for Peru that turns natural language, voice notes, and receipt images into structured expenses. Built around an AI chat, OCR, semantic search, cached analysis, and a shared web/mobile backend.
-
-**Next.js** · **React Native** · **Supabase** · **Gemini**
-
-[↗ Open YANOPE](https://mi-super-app-brown.vercel.app)
-
-### 02 · SURFVR
-**Experimental surfing simulator · Playable prototype**
-
-A surfing simulation built around wave evolution, board physics, carving, and the feeling of finding a line through a moving ocean. A place where software, physics, and my love for surfing collide.
-
-**Unity** · **C#** · **Physics** · **VR**
-
-[↗ Project site](https://surfvr.site) · [Source code](https://github.com/FabianUcode/surfvr)
-
-### 03 · DESLUMBRA DIGITAL
-**Digital ecosystem · Live and evolving**
-
-A connected ecosystem for Deslumbra Perú, including its corporate website and an education platform with authentication, enrollment, lesson progress, quizzes, certificates, email workflows, and media delivery.
-
-**Vue** · **Hono** · **Cloudflare D1** · **Vercel**
-
-[↗ Corporate site](https://deslumbraperu.com) · [DeslumbraEduca](https://educa.deslumbraperu.com)
-
-### 04 · INTER INVENTORY IT
-**Internal systems · Asset management**
-
-An internal IT asset-management platform covering equipment lifecycle, assignments, offboarding, dashboards, reporting, audit trails, role-based access, and a read-only AI assistant.
-
-**Vue 3** · **TypeScript** · **Supabase** · **PostgreSQL**
-
-### 05 · INVENTORIA
-**AI workflow exploration**
-
-Exploring how intelligent workflows can remove friction, make information easier to query, and make everyday operations more useful.
-
-**AI automation** · **Workflow design** · **Product thinking**
-
-## / 03 — TOOLBOX
-
-The tools I use to turn ideas into working systems.
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,vue,react,nextjs,tailwind,spring,nodejs,postgres,mysql,supabase,cloudflare,docker,git,github,vercel&perline=9&theme=dark" alt="Technology stack icons" />
-
-</div>
-
-**Also working with:** Hono · REST APIs · Cloudflare Workers · n8n · Claude · Gemini API · OCR · Playwright · Jira · Apple Business Manager.
-
-## / 04 — WHAT I'M FOCUSED ON
-
-- Building AI-powered products that solve everyday problems.
-- Designing practical automations for real operational workflows.
-- Making internal systems clearer, faster, and easier to maintain.
-- Exploring the intersection of software, AI agents, and product design.
-
-## / 05 — EXPERIENCE
-
-**Support Specialist — Delivery Quality** · OpenLoop  
-*Automation, quality assurance, process improvement, Python, REST APIs, and operational analytics.*
-
-Previously: Technical Support Representative at OpenLoop · Tech & Audiovisual Specialist at Deslumbra Perú.
-
-## / 06 — GITHUB ACTIVITY
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=FabianUcode&show_icons=true&hide_border=true&bg_color=0D1117&title_color=5EEAD4&icon_color=5EEAD4&text_color=C9D1D9&rank_icon=github" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FabianUcode&layout=compact&hide_border=true&bg_color=0D1117&title_color=5EEAD4&text_color=C9D1D9" alt="Most used languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=FabianUcode&hide_border=true&background=0D1117&ring=5EEAD4&fire=5EEAD4&currStreakLabel=5EEAD4&sideLabels=C9D1D9&dates=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="GitHub contribution streak" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=FabianUcode&bg_color=0D1117&color=5EEAD4&line=14B8A6&point=F8FAFC&area=true&hide_border=true" width="98%" alt="GitHub contribution activity graph" />
-
-</div>
-
----
-
-<div align="center">
-
-### Let's build something useful.
-
-I'm always up for thoughtful problems, interesting products, and conversations about what technology can make possible.
-
-**[fabian-castro.dev](https://fabian-castro.dev)** · **[LinkedIn](https://www.linkedin.com/in/jose-fabian-castro-lujan-ripoll-096084275)** · **[Email](mailto:fabiancastrol2005@gmail.com)**
-
-<br/>
-
-*Built with curiosity. Shipped with purpose.*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2DD4BF,55:123B3A,100:0B1220&height=110&section=footer" width="100%" alt="" />
+<sub>BUILT WITH CURIOSITY · SHIPPED WITH PURPOSE</sub>
 
 </div>
