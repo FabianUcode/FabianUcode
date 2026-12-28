@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250" role="img" aria-labelledby="title desc">
+<title id="title">Fabian Castro — profile banner</title><desc id="desc">A dark, technical banner with a teal gradient, subtle grid, and a concise introduction.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080d18"/><stop offset=".58" stop-color="#102b30"/><stop offset="1" stop-color="#123f3c"/></linearGradient>
+  <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5eead4" stop-opacity=".28"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></linearGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#b8fff4" stroke-opacity=".075" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="250" rx="22" fill="url(#bg)"/><rect width="1200" height="250" rx="22" fill="url(#grid)"/>
+<circle cx="1050" cy="35" r="205" fill="url(#glow)"/><circle cx="1080" cy="115" r="110" fill="none" stroke="#5eead4" stroke-opacity=".18"/><circle cx="1080" cy="115" r="78" fill="none" stroke="#5eead4" stroke-opacity=".15"/><circle cx="1080" cy="115" r="45" fill="none" stroke="#5eead4" stroke-opacity=".12"/>
+<path d="M865 250L1120 0M940 250L1195 0" stroke="#5eead4" stroke-opacity=".10"/>
+<rect x="66" y="42" width="8" height="8" rx="4" fill="#5eead4"/><text x="88" y="51" fill="#8cefe0" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="3">SYSTEMS  /  AUTOMATION  /  SOFTWARE</text>
+<text x="66" y="119" fill="#f4faf9" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="700" letter-spacing="-1.5">Fabian Castro</text>
+<text x="68" y="157" fill="#c0d7d6" font-family="Arial,Helvetica,sans-serif" font-size="20">I turn complex workflows into useful systems.</text>
+<text x="68" y="204" fill="#78bdb5" font-family="monospace" font-size="13">IT OPERATIONS  ·  AI &amp; AUTOMATION  ·  PRODUCT ENGINEERING</text>
+<g transform="translate(1020 179)"><rect width="116" height="32" rx="16" fill="#5eead4" fill-opacity=".12" stroke="#5eead4" stroke-opacity=".45"/><circle cx="17" cy="16" r="4" fill="#5eead4"/><text x="30" y="21" fill="#c8fff7" font-family="monospace" font-size="11">BUILD / SHIP</text></g>
+</svg>
