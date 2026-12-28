@@ -75,26 +75,16 @@ A selection of products, prototypes, and systems. Each one is labelled by its re
         <img src="./assets/deslumbra-ecosystem.svg" width="100%" alt="Deslumbra Perú digital ecosystem: public website, Educa learning platform and CRM operations platform connected through enrollment workflows" />
       </a>
       <h3>03 · DESLUMBRA DIGITAL ECOSYSTEM</h3>
-      <p><strong>Three platforms. One connected education and operations journey.</strong></p>
-      <p>I designed and developed the digital ecosystem for Deslumbra Perú: a public-facing website, a virtual academy, and an operations CRM. Each product has a distinct role, while the CRM and Educa work together to connect family registrations and workshop operations with the learner experience.</p>
-      <p><sub>LIVE DIGITAL ECOSYSTEM · END-TO-END PRODUCT DEVELOPMENT</sub></p>
-      <h4>01 / Deslumbra Landing — public presence</h4>
-      <p>The public website that introduces the organization, its services, programs, workshops, and resources. Built to make information easy to discover and help families understand the available services.</p>
-      <p><a href="https://deslumbraperu.com">Visit deslumbaperu.com ↗</a></p>
-      <h4>02 / DeslumbraEduca — learning platform</h4>
-      <p>The virtual academy and LMS where learners access courses, lessons, learning progress, quizzes, and certificates. It provides the digital learning experience behind the education programs.</p>
-      <p><a href="https://educa.deslumbraperu.com">Visit DeslumbraEduca ↗</a></p>
-      <h4>03 / Deslumbra CRM — operations &amp; family enrollment</h4>
-      <p>The operational platform used to coordinate workshops, families, registrations, attendance, and certificates. Its family-facing enrollment experience connects registration workflows with DeslumbraEduca, so operational management and the learning journey work as one ecosystem.</p>
-      <p><a href="https://crm.deslumbraperu.com">Visit Deslumbra CRM ↗</a></p>
-      <p><strong>How the pieces fit:</strong> the landing page is the public front door; the CRM coordinates operational and enrollment workflows; and Educa delivers the online learning experience. The CRM–Educa integration bridges enrollment with learner access and course participation.</p>
-      <p><code>Vue 3</code> <code>TypeScript</code> <code>Hono</code> <code>Cloudflare Workers</code> <code>Cloudflare D1</code> <code>Serverless architecture</code></p>
+      <p><strong>Three connected products for one digital experience.</strong></p>
+      <p>Designed and developed Deslumbra Perú’s digital ecosystem: a public website, an online learning platform, and an operations CRM. The CRM connects family registrations and workshop management with DeslumbraEduca, bringing operations and the learning experience together.</p>
+      <p><code>Vue 3</code> <code>TypeScript</code> <code>Hono</code> <code>Cloudflare Workers</code> <code>D1</code></p>
+      <p><a href="https://deslumbraperu.com">Landing page ↗</a> &nbsp;·&nbsp; <a href="https://educa.deslumbraperu.com">DeslumbraEduca ↗</a></p>
     </td>
     <td width="50%" valign="top">
       <img src="./assets/project-systems.svg" width="100%" alt="Internal systems and workflow automation project artwork" />
       <h3>04 · INTER INVENTORY IT</h3>
       <p><strong>Making internal operations more visible.</strong></p>
-      <p>An internal asset-management system covering equipment lifecycle, assignments, reassignments, offboarding, dashboards, reporting, audit trails, role-based access, and an AI assistant for read-only queries.</p>
+      <p>An internal IT asset-management system for equipment lifecycle, assignments, offboarding, dashboards, and reporting. It also includes a conversational AI assistant that searches system data, answers questions, and helps users find the information they need.</p>
       <p><sub>INTERNAL SYSTEM</sub></p>
       <p><code>Vue 3</code> <code>TypeScript</code> <code>Supabase</code> <code>PostgreSQL</code></p>
     </td>
