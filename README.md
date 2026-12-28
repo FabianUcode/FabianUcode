@@ -131,7 +131,7 @@ A selection of products, prototypes, and systems. Each one is labelled by its re
   <tr>
     <td width="24%" valign="top"><strong>Feb 2026 — Now</strong><br/><sub>CURRENT ROLE</sub></td>
     <td valign="top">
-      **Support Specialist — Delivery Quality** · OpenLoop
+      <strong>Support Specialist — Delivery Quality</strong> · OpenLoop
 
       Quality assurance and continuous improvement across support operations. Building automation with Python, REST APIs, and workflow tools; tracking turnaround time, SLA compliance, and resolution quality; documenting processes and supporting adoption of internal tools.
     </td>
@@ -139,7 +139,7 @@ A selection of products, prototypes, and systems. Each one is labelled by its re
   <tr>
     <td width="24%" valign="top"><strong>May 2025 — Feb 2026</strong></td>
     <td valign="top">
-      **Technical Support Representative** · OpenLoop
+      <strong>Technical Support Representative</strong> · OpenLoop
 
       L1 technical support for U.S. healthcare providers across access, application, and workflow issues. Licensing, onboarding and offboarding, provisioning, troubleshooting, escalation, and small scripts or API integrations to reduce repetitive work.
     </td>
@@ -147,7 +147,7 @@ A selection of products, prototypes, and systems. Each one is labelled by its re
   <tr>
     <td width="24%" valign="top"><strong>Jan 2023 — May 2025</strong></td>
     <td valign="top">
-      **Tech &amp; Audiovisual Specialist** · Deslumbra Perú
+      <strong>Tech &amp; Audiovisual Specialist</strong> · Deslumbra Perú
 
       Supported Windows, macOS, and Linux environments; delivered reliable audiovisual setups for workshops and events; built internal tools for scheduling, attendance, reporting, and operations; and helped launch the corporate website and e-learning platform.
     </td>
@@ -157,7 +157,7 @@ A selection of products, prototypes, and systems. Each one is labelled by its re
 ## 05 / How I approach a problem
 
 <div align="center">
-  <img src="./assets/project-systems.svg" width="88%" alt="A workflow: request, process, improve" />
+  <img src="./assets/build-loop.svg" width="100%" alt="A four-step approach: understand, find friction, build, measure and improve" />
 </div>
 
 1. **Understand the context** — talk to the people using the process and map what really happens.
