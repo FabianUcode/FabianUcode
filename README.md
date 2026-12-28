@@ -153,25 +153,7 @@ A selection of products, prototypes, and systems. Each one is labelled by its re
   </tr>
 </table>
 
-## 05 / How I approach a problem
-
-<div align="center">
-  <img src="./assets/build-loop.svg" width="100%" alt="A four-step approach: understand, find friction, build, measure and improve" />
-</div>
-
-1. **Understand the context** — talk to the people using the process and map what really happens.
-2. **Find the friction** — identify manual work, repeated decisions, broken handoffs, and missing visibility.
-3. **Build the smallest useful solution** — automate, integrate, or create a focused tool.
-4. **Measure and improve** — check whether it made the workflow faster, clearer, and more reliable.
-
-## 06 / Learning & certifications
-
-- **Scrum Fundamentals Certified**
-- **Leading People and Teams** — Coursera
-- **Coaching Ontológico** — Axon Training
-- **TOEFL ITP Advanced** — ICPNA
-
-## 07 / Beyond the screen
+## 05 / Beyond the screen
 
 🌊 Surfing, ocean time, and building SurfVR.
 
